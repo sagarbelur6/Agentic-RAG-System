@@ -1,0 +1,17 @@
+langchain
+langchain-openai
+langchain-chroma
+langchain-community
+langchain-text-splitters
+langgraph
+chromadb
+rank-bm25
+numpy
+pymupdf
+python-docx
+pandas
+openpyxl
+pillow
+python-dotenv
+matplotlib
+fpdf2
